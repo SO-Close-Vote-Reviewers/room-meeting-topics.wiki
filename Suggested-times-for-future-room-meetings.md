@@ -9,3 +9,4 @@ In order to schedule room meetings we need to know when people are going to be a
 | NathanOliver  | 18:00-02:00                        |                |
 | TylerH        | 13:00-21:00                        |                |
 | Makyen        | 17:00-07:00                        | 17:00-07:00    |
+| Sam           | 12:00-22:00                        |                |
