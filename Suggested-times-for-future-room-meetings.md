@@ -3,3 +3,4 @@ In order to schedule room meetings we need to know when people are going to be a
 ---
 
 gunr2171 - 17:00-02:00 weekdays (when not in meetings). 13:00-02:00 weekends.
+rene     - 17:00-02:00 weekdays.
