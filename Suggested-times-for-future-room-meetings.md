@@ -2,7 +2,9 @@ In order to schedule room meetings we need to know when people are going to be a
 
 ---
 
-gunr2171     - 17:00-02:00 weekdays (when not in meetings). 13:00-02:00 weekends.<br>
-rene         - 17:00-02:00 weekdays.<br>
-NathanOliver - 18:00-02:00 weekdays.<br>
-TylerH       - 13:00-21:00 weekdays.<br>
+| Who           | Weekdays (UTC)                     | Weekends (UTC) |
+| ------------- |:----------------------------------:|:--------------:|
+| gunr2171      | 17:00-02:00 (when not in meetings) | 13:00-02:00    |
+| rene          | 17:00-02:00                        |                |
+| NathanOliver  | 18:00-02:00                        |                |
+| TylerH        | 13:00-21:00 weekdays               |                |
